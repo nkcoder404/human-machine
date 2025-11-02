@@ -1,0 +1,62 @@
+﻿generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String?
+  role      String   @default("user")
+  createdAt DateTime @default(now())
+  calls     Call[]
+}
+
+model Call {
+  id            String      @id @default(cuid())
+  userId        String?
+  to            String
+  strategy      String
+  status        String      @default("initiated")
+  twilioCallSid String?     @unique
+  startedAt     DateTime?
+  answeredAt    DateTime?
+  endedAt       DateTime?
+  durationSec   Int?
+  hangupReason  String?
+  createdAt     DateTime    @default(now())
+  events        CallEvent[]
+  amdResult     AMDResult?
+  user          User?       @relation(fields: [userId], references: [id])
+
+  @@index([userId])
+  @@index([strategy])
+  @@index([status])
+}
+
+model CallEvent {
+  id        String   @id @default(cuid())
+  callId    String
+  type      String
+  payload   Json?
+  createdAt DateTime @default(now())
+  call      Call     @relation(fields: [callId], references: [id])
+
+  @@index([callId])
+  @@index([type])
+}
+
+model AMDResult {
+  id         String   @id @default(cuid())
+  callId     String   @unique
+  label      String
+  confidence Float
+  detector   String?
+  details    Json?
+  createdAt  DateTime @default(now())
+  call       Call     @relation(fields: [callId], references: [id])
+}

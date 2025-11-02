@@ -1,0 +1,58 @@
+/*!*****************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[12].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[12].use[3]!./src/app/globals.css ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************/
+/* Basic global styles for Next.js app */
+:root{
+  --bg:#0f1724;
+  --card:#111827;
+  --muted:#9ca3af;
+  --accent:#06b6d4;
+  --white:#ffffff;
+}
+
+html,body,#root{
+  height:100%;
+}
+
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--white);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+a{ color:var(--accent); text-decoration:none; }
+.container{ max-width:1024px; margin:0 auto; padding:1rem; }
+header{ display:flex; align-items:center; gap:1rem; padding:1rem 0; }
+nav ul{ list-style:none; padding:0; margin:0; display:flex; gap:0.75rem; }
+nav a{ color:var(--muted); font-weight:500; }
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./src/components/Header.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+/* Minimal header styles */
+.Header_header__MvnS2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+.Header_brand__tPzig {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+.Header_nav__EE71E {
+  display: flex;
+  gap: 0.75rem;
+}
+.Header_navLink__Q_hTB {
+  color: var(--muted);
+  text-decoration: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+.Header_navLink__Q_hTB:hover {
+  color: var(--accent);
+  background: rgba(255,255,255,0.02);
+}

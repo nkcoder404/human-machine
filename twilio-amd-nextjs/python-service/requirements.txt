@@ -1,0 +1,10 @@
+Flask
+FastAPI
+torch
+transformers
+numpy
+scipy
+pydub
+requests
+soundfile
+librosa

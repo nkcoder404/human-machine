@@ -1,0 +1,8 @@
+model Call {
+  id        Int      @id @default(autoincrement())
+  targetNumber String
+  strategy  String
+  status    String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

@@ -1,0 +1,41 @@
+{
+  "name": "twilio-amd-nextjs",
+  "version": "1.0.0",
+  "description": "A Next.js application for advanced answering machine detection using Twilio.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "jest"
+  },
+  "dependencies": {
+    "next": "14.0.0",
+    "react": "18.0.0",
+    "react-dom": "18.0.0",
+    "twilio": "^3.70.0",
+    "prisma": "^3.0.0",
+    "better-auth": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.5.0",
+    "eslint": "^8.0.0",
+    "prettier": "^2.5.0",
+    "jest": "^27.0.0"
+  },
+  "keywords": [
+    "twilio",
+    "amd",
+    "nextjs",
+    "telephony",
+    "machine-learning"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/twilio-amd-nextjs.git"
+  }
+}
